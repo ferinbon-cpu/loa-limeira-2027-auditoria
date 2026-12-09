@@ -18056,19 +18056,19 @@
   },
   "pages": {
     "437627": {
-      "erro": "",
+      "erro": "URLError: <urlopen error timed out>",
       "html_bytes": 425881,
       "html_sha256": "33b2db9f9afe0ad829091d028a178de2c1626c8abf1557794008a2a12432a56c",
-      "http": 200,
+      "http": "",
       "id": "437627",
       "links_arquivo": 728,
       "origem": "processo oficial",
-      "proxima_tentativa": "",
+      "proxima_tentativa": "2026-12-16T14:58:30.314067+00:00",
       "rotulo": "PL nº 144/2026",
-      "status": "HTML_LIDO",
-      "tentativas": 28,
+      "status": "FALHA_TEMPORARIA",
+      "tentativas": 29,
       "tipo": "PRINCIPAL",
-      "ultima_consulta": "2026-12-08T03:34:52+00:00",
+      "ultima_consulta": "2026-12-09T14:58:14+00:00",
       "url": "https://consulta.limeira.sp.leg.br/Documentos/Documento/437627"
     },
     "439068": {
@@ -23720,7 +23720,7 @@
       "url": "https://consulta.limeira.sp.leg.br/Documentos/Documento/440747"
     }
   },
-  "runs": 162,
+  "runs": 164,
   "schema": 1,
-  "updated_utc": "2026-12-08T20:31:34+00:00"
+  "updated_utc": "2026-12-09T14:58:30+00:00"
 }
