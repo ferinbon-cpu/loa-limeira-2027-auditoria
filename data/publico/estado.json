@@ -18052,23 +18052,59 @@
       "prova": "URL_EXPLICITA_NO_HTML_PUBLICO",
       "rotulo_publico": "Requerimento de Votação de Emendas e Subemendas PL 144-2026 - Bloco",
       "url_oficial": "https://consulta.limeira.sp.leg.br/arquivo?Id=611712"
+    },
+    "614613": {
+      "e_novo_dentre_336": "NAO_AFERIDO",
+      "fontes": [
+        "437627"
+      ],
+      "id": "614613",
+      "preservado_no_drive": "NAO_AFERIDO",
+      "primeiro_registro_utc": "2026-12-16T18:58:26+00:00",
+      "prova": "URL_EXPLICITA_NO_HTML_PUBLICO",
+      "rotulo_publico": "REDAÇÃO FINAL - PL 144-26",
+      "url_oficial": "https://consulta.limeira.sp.leg.br/arquivo?Id=614613"
+    },
+    "616118": {
+      "e_novo_dentre_336": "NAO_AFERIDO",
+      "fontes": [
+        "437627"
+      ],
+      "id": "616118",
+      "preservado_no_drive": "NAO_AFERIDO",
+      "primeiro_registro_utc": "2026-12-16T18:58:26+00:00",
+      "prova": "URL_EXPLICITA_NO_HTML_PUBLICO",
+      "rotulo_publico": "7489-26 PL 144-26",
+      "url_oficial": "https://consulta.limeira.sp.leg.br/arquivo?Id=616118"
+    },
+    "616129": {
+      "e_novo_dentre_336": "NAO_AFERIDO",
+      "fontes": [
+        "437627"
+      ],
+      "id": "616129",
+      "preservado_no_drive": "NAO_AFERIDO",
+      "primeiro_registro_utc": "2026-12-16T18:58:26+00:00",
+      "prova": "URL_EXPLICITA_NO_HTML_PUBLICO",
+      "rotulo_publico": "7489-26 PL 144-26",
+      "url_oficial": "https://consulta.limeira.sp.leg.br/arquivo?Id=616129"
     }
   },
   "pages": {
     "437627": {
-      "erro": "URLError: <urlopen error timed out>",
-      "html_bytes": 425881,
-      "html_sha256": "33b2db9f9afe0ad829091d028a178de2c1626c8abf1557794008a2a12432a56c",
-      "http": "",
+      "erro": "",
+      "html_bytes": 433295,
+      "html_sha256": "81df8bd85be470a4317b579fe0074e1d4bc1c62b8da3ee9ae5813f3ef71149cd",
+      "http": 200,
       "id": "437627",
-      "links_arquivo": 728,
+      "links_arquivo": 731,
       "origem": "processo oficial",
-      "proxima_tentativa": "2026-12-16T14:58:30.314067+00:00",
+      "proxima_tentativa": "",
       "rotulo": "PL nº 144/2026",
-      "status": "FALHA_TEMPORARIA",
-      "tentativas": 29,
+      "status": "HTML_LIDO",
+      "tentativas": 30,
       "tipo": "PRINCIPAL",
-      "ultima_consulta": "2026-12-09T14:58:14+00:00",
+      "ultima_consulta": "2026-12-16T18:58:23+00:00",
       "url": "https://consulta.limeira.sp.leg.br/Documentos/Documento/437627"
     },
     "439068": {
@@ -23720,7 +23756,7 @@
       "url": "https://consulta.limeira.sp.leg.br/Documentos/Documento/440747"
     }
   },
-  "runs": 172,
+  "runs": 174,
   "schema": 1,
-  "updated_utc": "2026-12-16T03:46:09+00:00"
+  "updated_utc": "2026-12-16T18:58:26+00:00"
 }
