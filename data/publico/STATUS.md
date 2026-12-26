@@ -1,6 +1,6 @@
 # Coleta automática pública — PL 144/2026
 
-Data (UTC): 2026-12-26T00:08:58+00:00
+Data (UTC): 2026-12-26T08:44:14+00:00
 
 **Páginas indexadas:** 354
 **Páginas lidas:** 354
